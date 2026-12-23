@@ -47,9 +47,9 @@ Tech, the simple way: tools, tips and how things work. [Subscribe →](https://w
 
 <!-- VIDEOS:START -->
 <p align="center">
+<a href="https://www.youtube.com/watch?v=gAHeC2JX5Ks" title="Avengers: Doomsday seats: how only one fan gets it"><img src="https://i.ytimg.com/vi/gAHeC2JX5Ks/hqdefault.jpg" width="32%" alt="Avengers: Doomsday seats: how only one fan gets it" /></a>
 <a href="https://www.youtube.com/watch?v=gg7decMQEXE" title="Why Do Visitors Leave Your Website in Seconds?"><img src="https://i.ytimg.com/vi/gg7decMQEXE/hqdefault.jpg" width="32%" alt="Why Do Visitors Leave Your Website in Seconds?" /></a>
 <a href="https://www.youtube.com/watch?v=esBdxzj22YQ" title="How to spot a scam message in five seconds"><img src="https://i.ytimg.com/vi/esBdxzj22YQ/hqdefault.jpg" width="32%" alt="How to spot a scam message in five seconds" /></a>
-<a href="https://www.youtube.com/watch?v=ECwV8ldBq4o" title="Where Does Your Tap Go?"><img src="https://i.ytimg.com/vi/ECwV8ldBq4o/hqdefault.jpg" width="32%" alt="Where Does Your Tap Go?" /></a>
 </p>
 <!-- VIDEOS:END -->
 
