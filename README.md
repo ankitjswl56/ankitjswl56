@@ -47,7 +47,7 @@ Tech, the simple way: tools, tips and how things work. [Subscribe →](https://w
 
 <!-- VIDEOS:START -->
 <p align="center">
-<a href="https://www.youtube.com/watch?v=qcAxiGejD60" title="What If the App Crashes While Sending Money?"><img src="https://i.ytimg.com/vi/qcAxiGejD60/hqdefault.jpg" width="32%" alt="What If the App Crashes While Sending Money?" /></a>
+<a href="https://www.youtube.com/watch?v=qcAxiGejD60" title="What If the App Crashes While Sending Money? #shorts"><img src="https://i.ytimg.com/vi/qcAxiGejD60/hqdefault.jpg" width="32%" alt="What If the App Crashes While Sending Money? #shorts" /></a>
 <a href="https://www.youtube.com/watch?v=4wK2adV2wXU" title="How Your Delivery Map Shows the Rider Live"><img src="https://i.ytimg.com/vi/4wK2adV2wXU/hqdefault.jpg" width="32%" alt="How Your Delivery Map Shows the Rider Live" /></a>
 <a href="https://www.youtube.com/watch?v=BtN2VgtcWck" title="How shop search understands your typos"><img src="https://i.ytimg.com/vi/BtN2VgtcWck/hqdefault.jpg" width="32%" alt="How shop search understands your typos" /></a>
 </p>
