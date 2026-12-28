@@ -34,11 +34,11 @@ I'm a senior full-stack and AI engineer in Nepal, working remotely with companie
 How I design systems that keep working, in plain words, with live demos. [All case studies →](https://www.jaiswalankit.com.np/engineering)
 
 <!-- ARTICLES:START -->
+- [An AI Fact-Checker with Verified Quotes and Credibility Scoring](https://www.jaiswalankit.com.np/engineering/Building-an-AI-Fact-Checker) <sub>· Dec 2026</sub>
 - [Back-of-the-Envelope Maths in System Design](https://www.jaiswalankit.com.np/engineering/The-Art-of-Back-of-the-Envelope) <sub>· May 2026</sub>
 - [A Self-Healing Text-to-SQL AI Agent](https://www.jaiswalankit.com.np/engineering/Architecting-a-Fault-Tolerant-AI-Agent) <sub>· May 2026</sub>
 - [How SaaS Architecture Grows: 100 to 100K Users](https://www.jaiswalankit.com.np/engineering/The-Evolution-of-a-SaaS-Architecture) <sub>· Apr 2026</sub>
 - [Agentic RAG for an AI Coach with 25,000 Users](https://www.jaiswalankit.com.np/engineering/Beyond-Basic-RAG) <sub>· Nov 2025</sub>
-- [Zero-Touch AWS Provisioning in 5 Minutes](https://www.jaiswalankit.com.np/engineering/Architecting-Instant-Scale) <sub>· Jul 2024</sub>
 <!-- ARTICLES:END -->
 
 ### Latest videos
@@ -47,9 +47,9 @@ Tech, the simple way: tools, tips and how things work. [Subscribe →](https://w
 
 <!-- VIDEOS:START -->
 <p align="center">
+<a href="https://www.youtube.com/watch?v=KDSIM-OFEf0" title="Why Videos Play Even on Slow Internet (HLS) #shorts"><img src="https://i.ytimg.com/vi/KDSIM-OFEf0/hqdefault.jpg" width="32%" alt="Why Videos Play Even on Slow Internet (HLS) #shorts" /></a>
 <a href="https://www.youtube.com/watch?v=izL3A48dPPg" title="Why Apps Get Slow: the Database Index #shorts"><img src="https://i.ytimg.com/vi/izL3A48dPPg/hqdefault.jpg" width="32%" alt="Why Apps Get Slow: the Database Index #shorts" /></a>
 <a href="https://www.youtube.com/watch?v=qcAxiGejD60" title="What If the App Crashes While Sending Money? #shorts"><img src="https://i.ytimg.com/vi/qcAxiGejD60/hqdefault.jpg" width="32%" alt="What If the App Crashes While Sending Money? #shorts" /></a>
-<a href="https://www.youtube.com/watch?v=4wK2adV2wXU" title="How Your Delivery Map Shows the Rider Live"><img src="https://i.ytimg.com/vi/4wK2adV2wXU/hqdefault.jpg" width="32%" alt="How Your Delivery Map Shows the Rider Live" /></a>
 </p>
 <!-- VIDEOS:END -->
 
