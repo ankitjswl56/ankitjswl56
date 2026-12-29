@@ -47,9 +47,9 @@ Tech, the simple way: tools, tips and how things work. [Subscribe →](https://w
 
 <!-- VIDEOS:START -->
 <p align="center">
+<a href="https://www.youtube.com/watch?v=fJI30rv3Psg" title="How Big Online Shops Never Break (System Design in 50 s) #shorts"><img src="https://i.ytimg.com/vi/fJI30rv3Psg/hqdefault.jpg" width="32%" alt="How Big Online Shops Never Break (System Design in 50 s) #shorts" /></a>
+<a href="https://www.youtube.com/watch?v=jX5h7gAmm38" title="Why AI Chatbots Make Things Up (and the Fix: RAG) #shorts"><img src="https://i.ytimg.com/vi/jX5h7gAmm38/hqdefault.jpg" width="32%" alt="Why AI Chatbots Make Things Up (and the Fix: RAG) #shorts" /></a>
 <a href="https://www.youtube.com/watch?v=KDSIM-OFEf0" title="Why Videos Play Even on Slow Internet (HLS) #shorts"><img src="https://i.ytimg.com/vi/KDSIM-OFEf0/hqdefault.jpg" width="32%" alt="Why Videos Play Even on Slow Internet (HLS) #shorts" /></a>
-<a href="https://www.youtube.com/watch?v=izL3A48dPPg" title="Why Apps Get Slow: the Database Index #shorts"><img src="https://i.ytimg.com/vi/izL3A48dPPg/hqdefault.jpg" width="32%" alt="Why Apps Get Slow: the Database Index #shorts" /></a>
-<a href="https://www.youtube.com/watch?v=qcAxiGejD60" title="What If the App Crashes While Sending Money? #shorts"><img src="https://i.ytimg.com/vi/qcAxiGejD60/hqdefault.jpg" width="32%" alt="What If the App Crashes While Sending Money? #shorts" /></a>
 </p>
 <!-- VIDEOS:END -->
 
