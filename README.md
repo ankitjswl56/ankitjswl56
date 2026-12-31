@@ -47,9 +47,9 @@ Tech, the simple way: tools, tips and how things work. [Subscribe →](https://w
 
 <!-- VIDEOS:START -->
 <p align="center">
+<a href="https://www.youtube.com/watch?v=jCo4BRpT4TU" title="How Video Call Apps Survive New Year&#x27;s Midnight (System Design) #shorts"><img src="https://i.ytimg.com/vi/jCo4BRpT4TU/hqdefault.jpg" width="32%" alt="How Video Call Apps Survive New Year&#x27;s Midnight (System Design) #shorts" /></a>
+<a href="https://www.youtube.com/watch?v=GhWrNEgyHQg" title="Your Customers Shouldn&#x27;t Be Your Monitoring #shorts"><img src="https://i.ytimg.com/vi/GhWrNEgyHQg/hqdefault.jpg" width="32%" alt="Your Customers Shouldn&#x27;t Be Your Monitoring #shorts" /></a>
 <a href="https://www.youtube.com/watch?v=nDw0CHWEtnY" title="How Ticket Sites Survive a Million Fans (System Design in 50 s) #shorts"><img src="https://i.ytimg.com/vi/nDw0CHWEtnY/hqdefault.jpg" width="32%" alt="How Ticket Sites Survive a Million Fans (System Design in 50 s) #shorts" /></a>
-<a href="https://www.youtube.com/watch?v=NQ6RNJKzBxc" title="Sign in with Google, Explained (OAuth) #shorts"><img src="https://i.ytimg.com/vi/NQ6RNJKzBxc/hqdefault.jpg" width="32%" alt="Sign in with Google, Explained (OAuth) #shorts" /></a>
-<a href="https://www.youtube.com/watch?v=fJI30rv3Psg" title="How Big Online Shops Never Break (System Design in 50 s) #shorts"><img src="https://i.ytimg.com/vi/fJI30rv3Psg/hqdefault.jpg" width="32%" alt="How Big Online Shops Never Break (System Design in 50 s) #shorts" /></a>
 </p>
 <!-- VIDEOS:END -->
 
