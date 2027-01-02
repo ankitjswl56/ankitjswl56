@@ -47,9 +47,9 @@ Tech, the simple way: tools, tips and how things work. [Subscribe →](https://w
 
 <!-- VIDEOS:START -->
 <p align="center">
+<a href="https://www.youtube.com/watch?v=OIxxDXwiUsQ" title="How Food Delivery Apps Survive New Year&#x27;s Day (System Design) #shorts"><img src="https://i.ytimg.com/vi/OIxxDXwiUsQ/hqdefault.jpg" width="32%" alt="How Food Delivery Apps Survive New Year&#x27;s Day (System Design) #shorts" /></a>
 <a href="https://www.youtube.com/watch?v=jCo4BRpT4TU" title="How Video Call Apps Survive New Year&#x27;s Midnight (System Design) #shorts"><img src="https://i.ytimg.com/vi/jCo4BRpT4TU/hqdefault.jpg" width="32%" alt="How Video Call Apps Survive New Year&#x27;s Midnight (System Design) #shorts" /></a>
 <a href="https://www.youtube.com/watch?v=GhWrNEgyHQg" title="Your Customers Shouldn&#x27;t Be Your Monitoring #shorts"><img src="https://i.ytimg.com/vi/GhWrNEgyHQg/hqdefault.jpg" width="32%" alt="Your Customers Shouldn&#x27;t Be Your Monitoring #shorts" /></a>
-<a href="https://www.youtube.com/watch?v=nDw0CHWEtnY" title="How Ticket Sites Survive a Million Fans (System Design in 50 s) #shorts"><img src="https://i.ytimg.com/vi/nDw0CHWEtnY/hqdefault.jpg" width="32%" alt="How Ticket Sites Survive a Million Fans (System Design in 50 s) #shorts" /></a>
 </p>
 <!-- VIDEOS:END -->
 
